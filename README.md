@@ -2,11 +2,23 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.16.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.16.0_x64-setup.exe)**
+**[Download FrostCore 0.16.2](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.16.2_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.16.2** (2026-12-23)
+- The wallpaper carousel moves properly: no more gaps, overlaps or jumps, however fast you scroll
+- Dragging the carousel follows your finger or mouse, and a flick carries on
+- Every notch of the mouse wheel counts, and clicking a wallpaper at the edge slides to it
+- Fixed: the carousel redrew itself just after opening, and could lose your place
+
+**0.16.1** (2026-12-23)
+- Fixed: wallpapers you made or that came with Wallpaper Engine had no picture in the carousel, and didn’t change your colours
+- Fixed: downloaded wallpapers were in the carousel twice
+- Fixed: covers Steam already has on your PC weren’t used, including any you’ve set yourself in Steam
+- A wallpaper you’ve only just added changes your colours straight away
 
 **0.16.0** (2026-12-23)
 - Frosted glass on the bar, dock, launcher, control centre and menus. The frost melts where you point and freezes over again behind you
@@ -22,9 +34,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 **0.14.2** (2026-12-22)
 - An arrow next to the weather lists the apps running in the background
 - Click one to open it, or press its cross to close it completely
-
-**0.14.1** (2026-12-22)
-- A snowflake button on the dock that opens the launcher
-
-**0.14.0** (2026-12-22)
-- A proper installer, so nothing is built on your PC any more

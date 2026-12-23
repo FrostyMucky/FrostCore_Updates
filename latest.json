@@ -1,8 +1,28 @@
 {
-  "version": "0.16.0",
-  "file": "FrostCore_0.16.0_x64-setup.exe",
-  "sha256": "f135f5060ecade2a2ad95280c11610df03cfdb61cbb7bb23e584403dcebaeba7",
+  "version": "0.16.2",
+  "file": "FrostCore_0.16.2_x64-setup.exe",
+  "sha256": "e5dd3da6522f8c1e3638d4b150adb58326a323ec8563a68fc3c6f9e0712b77d8",
   "history": [
+    {
+      "version": "0.16.2",
+      "date": "2026-12-23",
+      "notes": [
+        "The wallpaper carousel moves properly: no more gaps, overlaps or jumps, however fast you scroll",
+        "Dragging the carousel follows your finger or mouse, and a flick carries on",
+        "Every notch of the mouse wheel counts, and clicking a wallpaper at the edge slides to it",
+        "Fixed: the carousel redrew itself just after opening, and could lose your place"
+      ]
+    },
+    {
+      "version": "0.16.1",
+      "date": "2026-12-23",
+      "notes": [
+        "Fixed: wallpapers you made or that came with Wallpaper Engine had no picture in the carousel, and didn’t change your colours",
+        "Fixed: downloaded wallpapers were in the carousel twice",
+        "Fixed: covers Steam already has on your PC weren’t used, including any you’ve set yourself in Steam",
+        "A wallpaper you’ve only just added changes your colours straight away"
+      ]
+    },
     {
       "version": "0.16.0",
       "date": "2026-12-23",
