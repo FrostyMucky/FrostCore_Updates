@@ -2,11 +2,16 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.16.2](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.16.2_x64-setup.exe)**
+**[Download FrostCore 0.16.3](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.16.3_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.16.3** (2026-12-23)
+- Choosing a wallpaper folds the carousel away to your desktop, then sweeps the new one in from the right once it has loaded
+- No more stretched, blurry picture between wallpapers
+- If a wallpaper is slow to load, it says so, and any key or click skips the wait
 
 **0.16.2** (2026-12-23)
 - The wallpaper carousel moves properly: no more gaps, overlaps or jumps, however fast you scroll
@@ -30,7 +35,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 **0.15.0** (2026-12-22)
 - Updates from inside FrostCore: it looks once a day, tells you what’s new, and installs when you press the button
 - A new Updates page, with the latest changes
-
-**0.14.2** (2026-12-22)
-- An arrow next to the weather lists the apps running in the background
-- Click one to open it, or press its cross to close it completely

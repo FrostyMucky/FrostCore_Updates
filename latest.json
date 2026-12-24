@@ -1,8 +1,17 @@
 {
-  "version": "0.16.2",
-  "file": "FrostCore_0.16.2_x64-setup.exe",
-  "sha256": "e5dd3da6522f8c1e3638d4b150adb58326a323ec8563a68fc3c6f9e0712b77d8",
+  "version": "0.16.3",
+  "file": "FrostCore_0.16.3_x64-setup.exe",
+  "sha256": "115f3a4232ab32c8ecc3cdce98371b1fe3c30b4bbe706da5d32157a65dd9ecd4",
   "history": [
+    {
+      "version": "0.16.3",
+      "date": "2026-12-23",
+      "notes": [
+        "Choosing a wallpaper folds the carousel away to your desktop, then sweeps the new one in from the right once it has loaded",
+        "No more stretched, blurry picture between wallpapers",
+        "If a wallpaper is slow to load, it says so, and any key or click skips the wait"
+      ]
+    },
     {
       "version": "0.16.2",
       "date": "2026-12-23",
