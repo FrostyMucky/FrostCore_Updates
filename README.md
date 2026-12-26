@@ -2,11 +2,18 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.16.3](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.16.3_x64-setup.exe)**
+**[Download FrostCore 0.17.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.17.0_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.17.0** (2026-12-26)
+- Widgets on your desktop, in frosted glass and your wallpaper’s colours: clock and weather, this PC, to do, and music
+- Right-click one to arrange them. They snap to the edges, the middle and each other
+- Turn them on and off under Widgets in this window
+- FrostCore hides the Windows taskbar by itself now, on every screen, so you don’t need Windhawk. It comes back when FrostCore closes
+- Widgets are plugins too, so you can make your own: use "surface": "widgets"
 
 **0.16.3** (2026-12-23)
 - Choosing a wallpaper folds the carousel away to your desktop, then sweeps the new one in from the right once it has loaded
@@ -31,7 +38,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 - A Frost slider on the Styles page, starting at 65%
 - Fixed: opening the background apps list dimmed the whole screen
 - Fixed: the bar sometimes started without your settings, in ice blue instead of your wallpaper’s colours
-
-**0.15.0** (2026-12-22)
-- Updates from inside FrostCore: it looks once a day, tells you what’s new, and installs when you press the button
-- A new Updates page, with the latest changes

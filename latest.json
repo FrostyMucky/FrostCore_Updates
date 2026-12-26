@@ -1,8 +1,19 @@
 {
-  "version": "0.16.3",
-  "file": "FrostCore_0.16.3_x64-setup.exe",
-  "sha256": "115f3a4232ab32c8ecc3cdce98371b1fe3c30b4bbe706da5d32157a65dd9ecd4",
+  "version": "0.17.0",
+  "file": "FrostCore_0.17.0_x64-setup.exe",
+  "sha256": "0e7034a48e2bbc05d45925f164896f8b806a5d3b142b7e99df835fcce5d865c7",
   "history": [
+    {
+      "version": "0.17.0",
+      "date": "2026-12-26",
+      "notes": [
+        "Widgets on your desktop, in frosted glass and your wallpaper’s colours: clock and weather, this PC, to do, and music",
+        "Right-click one to arrange them. They snap to the edges, the middle and each other",
+        "Turn them on and off under Widgets in this window",
+        "FrostCore hides the Windows taskbar by itself now, on every screen, so you don’t need Windhawk. It comes back when FrostCore closes",
+        "Widgets are plugins too, so you can make your own: use \"surface\": \"widgets\""
+      ]
+    },
     {
       "version": "0.16.3",
       "date": "2026-12-23",
