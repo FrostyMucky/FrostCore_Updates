@@ -2,11 +2,17 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.17.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.17.0_x64-setup.exe)**
+**[Download FrostCore 0.17.1](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.17.1_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.17.1** (2026-12-27)
+- Fixed: the Windows key could open Windows’ Start menu, or the wrong FrostCore menu, after locking your PC, leaving a game or using another app’s shortcut
+- The Windows key works from keyboards shared by Mouse without Borders, Parsec and remote desktops
+- Updating puts FrostCore back in the Start menu if its shortcut has gone missing
+- The FrostCore window is called Settings now
 
 **0.17.0** (2026-12-26)
 - Widgets on your desktop, in frosted glass and your wallpaper’s colours: clock and weather, this PC, to do, and music
@@ -31,10 +37,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 - Fixed: downloaded wallpapers were in the carousel twice
 - Fixed: covers Steam already has on your PC weren’t used, including any you’ve set yourself in Steam
 - A wallpaper you’ve only just added changes your colours straight away
-
-**0.16.0** (2026-12-23)
-- Frosted glass on the bar, dock, launcher, control centre and menus. The frost melts where you point and freezes over again behind you
-- Menus pour out of the button you pressed
-- A Frost slider on the Styles page, starting at 65%
-- Fixed: opening the background apps list dimmed the whole screen
-- Fixed: the bar sometimes started without your settings, in ice blue instead of your wallpaper’s colours

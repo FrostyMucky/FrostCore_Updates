@@ -1,8 +1,18 @@
 {
-  "version": "0.17.0",
-  "file": "FrostCore_0.17.0_x64-setup.exe",
-  "sha256": "0e7034a48e2bbc05d45925f164896f8b806a5d3b142b7e99df835fcce5d865c7",
+  "version": "0.17.1",
+  "file": "FrostCore_0.17.1_x64-setup.exe",
+  "sha256": "fe24acdd74234d28b123f9c37efc560e02304075aae954c8bf56689258862f2e",
   "history": [
+    {
+      "version": "0.17.1",
+      "date": "2026-12-27",
+      "notes": [
+        "Fixed: the Windows key could open Windows’ Start menu, or the wrong FrostCore menu, after locking your PC, leaving a game or using another app’s shortcut",
+        "The Windows key works from keyboards shared by Mouse without Borders, Parsec and remote desktops",
+        "Updating puts FrostCore back in the Start menu if its shortcut has gone missing",
+        "The FrostCore window is called Settings now"
+      ]
+    },
     {
       "version": "0.17.0",
       "date": "2026-12-26",
