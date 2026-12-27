@@ -2,11 +2,22 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.17.1](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.17.1_x64-setup.exe)**
+**[Download FrostCore 0.18.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.18.0_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.18.0** (2026-12-27)
+- The bar is three pieces of glass now, and the middle one is the notch. Point at it and it pours open
+- In the notch: music, messages, clipboard, the volume of each app, reminders and your widgets
+- Reminders: type something like “bins out 19:30” or “call Sam tomorrow 9am”. It’s the only thing that opens the notch by itself
+- New messages are only a dot on the notch until you look. Windows asks you first, under Privacy, Notifications
+- Fixed: the Windows key could still open Start when you hadn’t clicked on anything yet
+- You can turn the notch off under Bar and dock in Settings, and make tabs of your own as plugins
+
+**0.17.2** (2026-12-27)
+- Uses a lot less memory: FrostCore’s windows share one process, and menus give back what they drew with once they’re closed
 
 **0.17.1** (2026-12-27)
 - Fixed: the Windows key could open Windows’ Start menu, or the wrong FrostCore menu, after locking your PC, leaving a game or using another app’s shortcut
@@ -25,15 +36,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 - Choosing a wallpaper folds the carousel away to your desktop, then sweeps the new one in from the right once it has loaded
 - No more stretched, blurry picture between wallpapers
 - If a wallpaper is slow to load, it says so, and any key or click skips the wait
-
-**0.16.2** (2026-12-23)
-- The wallpaper carousel moves properly: no more gaps, overlaps or jumps, however fast you scroll
-- Dragging the carousel follows your finger or mouse, and a flick carries on
-- Every notch of the mouse wheel counts, and clicking a wallpaper at the edge slides to it
-- Fixed: the carousel redrew itself just after opening, and could lose your place
-
-**0.16.1** (2026-12-23)
-- Fixed: wallpapers you made or that came with Wallpaper Engine had no picture in the carousel, and didn’t change your colours
-- Fixed: downloaded wallpapers were in the carousel twice
-- Fixed: covers Steam already has on your PC weren’t used, including any you’ve set yourself in Steam
-- A wallpaper you’ve only just added changes your colours straight away

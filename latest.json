@@ -1,8 +1,27 @@
 {
-  "version": "0.17.1",
-  "file": "FrostCore_0.17.1_x64-setup.exe",
-  "sha256": "fe24acdd74234d28b123f9c37efc560e02304075aae954c8bf56689258862f2e",
+  "version": "0.18.0",
+  "file": "FrostCore_0.18.0_x64-setup.exe",
+  "sha256": "c80d3ab64e60ecf3d885da09918bd3307499da455000d74c5cbe02eaf8f4a66f",
   "history": [
+    {
+      "version": "0.18.0",
+      "date": "2026-12-27",
+      "notes": [
+        "The bar is three pieces of glass now, and the middle one is the notch. Point at it and it pours open",
+        "In the notch: music, messages, clipboard, the volume of each app, reminders and your widgets",
+        "Reminders: type something like “bins out 19:30” or “call Sam tomorrow 9am”. It’s the only thing that opens the notch by itself",
+        "New messages are only a dot on the notch until you look. Windows asks you first, under Privacy, Notifications",
+        "Fixed: the Windows key could still open Start when you hadn’t clicked on anything yet",
+        "You can turn the notch off under Bar and dock in Settings, and make tabs of your own as plugins"
+      ]
+    },
+    {
+      "version": "0.17.2",
+      "date": "2026-12-27",
+      "notes": [
+        "Uses a lot less memory: FrostCore’s windows share one process, and menus give back what they drew with once they’re closed"
+      ]
+    },
     {
       "version": "0.17.1",
       "date": "2026-12-27",
