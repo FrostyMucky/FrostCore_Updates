@@ -1,8 +1,17 @@
 {
-  "version": "0.18.0",
-  "file": "FrostCore_0.18.0_x64-setup.exe",
-  "sha256": "c80d3ab64e60ecf3d885da09918bd3307499da455000d74c5cbe02eaf8f4a66f",
+  "version": "0.18.1",
+  "file": "FrostCore_0.18.1_x64-setup.exe",
+  "sha256": "c5eccf0769ff42c7b00012d625c51631d522e498505dc7a47ac1889bbcff3fd2",
   "history": [
+    {
+      "version": "0.18.1",
+      "date": "2026-12-27",
+      "notes": [
+        "Uses less memory: your graphics card only moves things now, instead of painting them too",
+        "Save memory, under Hotkeys and system in Settings: about half as much again, by leaving the graphics card out altogether",
+        "The memory figure now counts what’s really in use, like Task Manager. Before, it also counted memory that was only set aside, so it read too high"
+      ]
+    },
     {
       "version": "0.18.0",
       "date": "2026-12-27",

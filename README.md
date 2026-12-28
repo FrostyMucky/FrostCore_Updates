@@ -2,11 +2,16 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.18.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.18.0_x64-setup.exe)**
+**[Download FrostCore 0.18.1](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.18.1_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.18.1** (2026-12-27)
+- Uses less memory: your graphics card only moves things now, instead of painting them too
+- Save memory, under Hotkeys and system in Settings: about half as much again, by leaving the graphics card out altogether
+- The memory figure now counts what’s really in use, like Task Manager. Before, it also counted memory that was only set aside, so it read too high
 
 **0.18.0** (2026-12-27)
 - The bar is three pieces of glass now, and the middle one is the notch. Point at it and it pours open
@@ -31,8 +36,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 - Turn them on and off under Widgets in this window
 - FrostCore hides the Windows taskbar by itself now, on every screen, so you don’t need Windhawk. It comes back when FrostCore closes
 - Widgets are plugins too, so you can make your own: use "surface": "widgets"
-
-**0.16.3** (2026-12-23)
-- Choosing a wallpaper folds the carousel away to your desktop, then sweeps the new one in from the right once it has loaded
-- No more stretched, blurry picture between wallpapers
-- If a wallpaper is slow to load, it says so, and any key or click skips the wait
