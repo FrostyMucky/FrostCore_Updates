@@ -1,8 +1,20 @@
 {
-  "version": "0.18.1",
-  "file": "FrostCore_0.18.1_x64-setup.exe",
-  "sha256": "c5eccf0769ff42c7b00012d625c51631d522e498505dc7a47ac1889bbcff3fd2",
+  "version": "0.19.0",
+  "file": "FrostCore_0.19.0_x64-setup.exe",
+  "sha256": "3a823bb3f964bde5195251d422d564de997952e7096ba42c77b6ba934a267461",
   "history": [
+    {
+      "version": "0.19.0",
+      "date": "2026-12-28",
+      "notes": [
+        "Frost settles: leave your PC alone for three minutes and ice slowly grows over the glass. It melts when you’re back",
+        "Settings takes its colours and its view from your wallpaper",
+        "Home is down to your styles and three facts. Its switches moved to Styles and to Hotkeys and system",
+        "The notch shows each app’s own icon in Messages and Volume, and its lists fade where there’s more to scroll",
+        "The bar and dock keep their corners clear of ice until you’re away",
+        "Fewer words all over Settings"
+      ]
+    },
     {
       "version": "0.18.1",
       "date": "2026-12-27",

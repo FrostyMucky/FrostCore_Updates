@@ -2,11 +2,19 @@
 
 A desktop shell for Windows. This is where FrostCore looks for its updates.
 
-**[Download FrostCore 0.18.1](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.18.1_x64-setup.exe)**
+**[Download FrostCore 0.19.0](https://github.com/FrostyMucky/FrostCore_Updates/raw/main/FrostCore_0.19.0_x64-setup.exe)**
 
 Already have it? Open the FrostCore window, go to Updates and press **Check for updates**.
 
 ## What’s new
+
+**0.19.0** (2026-12-28)
+- Frost settles: leave your PC alone for three minutes and ice slowly grows over the glass. It melts when you’re back
+- Settings takes its colours and its view from your wallpaper
+- Home is down to your styles and three facts. Its switches moved to Styles and to Hotkeys and system
+- The notch shows each app’s own icon in Messages and Volume, and its lists fade where there’s more to scroll
+- The bar and dock keep their corners clear of ice until you’re away
+- Fewer words all over Settings
 
 **0.18.1** (2026-12-27)
 - Uses less memory: your graphics card only moves things now, instead of painting them too
@@ -29,10 +37,3 @@ Already have it? Open the FrostCore window, go to Updates and press **Check for 
 - The Windows key works from keyboards shared by Mouse without Borders, Parsec and remote desktops
 - Updating puts FrostCore back in the Start menu if its shortcut has gone missing
 - The FrostCore window is called Settings now
-
-**0.17.0** (2026-12-26)
-- Widgets on your desktop, in frosted glass and your wallpaper’s colours: clock and weather, this PC, to do, and music
-- Right-click one to arrange them. They snap to the edges, the middle and each other
-- Turn them on and off under Widgets in this window
-- FrostCore hides the Windows taskbar by itself now, on every screen, so you don’t need Windhawk. It comes back when FrostCore closes
-- Widgets are plugins too, so you can make your own: use "surface": "widgets"
